@@ -1,0 +1,10 @@
+{
+  "id": "publish-status-indicator",
+  "name": "Publish Status Indicator",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Shows whether the active note is published, stale, or unpublished based on frontmatter fields.",
+  "author": "Cody Bontecou",
+  "authorUrl": "https://github.com/CodyBontecou",
+  "isDesktopOnly": false
+}

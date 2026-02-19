@@ -1,0 +1,57 @@
+/* ── Status bar ─────────────────────────────────────────────────────────── */
+
+.publish-status-bar {
+	cursor: pointer;
+	padding: 0 6px;
+	border-radius: 4px;
+	transition: background-color 0.15s ease;
+}
+
+.publish-status-bar:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+/* ── Modal ──────────────────────────────────────────────────────────────── */
+
+.publish-status-modal h2 {
+	margin-top: 0;
+}
+
+.publish-status-list {
+	list-style: none;
+	padding: 0;
+	margin: 0.75em 0;
+	max-height: 400px;
+	overflow-y: auto;
+}
+
+.publish-status-list-item {
+	padding: 6px 8px;
+	border-radius: 4px;
+	margin-bottom: 2px;
+}
+
+.publish-status-list-item:hover {
+	background-color: var(--background-modifier-hover);
+}
+
+.publish-status-link {
+	text-decoration: none;
+	color: var(--text-accent);
+	font-weight: 500;
+}
+
+.publish-status-link:hover {
+	text-decoration: underline;
+}
+
+.publish-status-label {
+	color: var(--text-muted);
+	font-size: 0.9em;
+}
+
+.publish-status-count {
+	color: var(--text-muted);
+	font-size: 0.85em;
+	margin-top: 0.5em;
+}
