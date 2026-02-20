@@ -37,6 +37,12 @@ publish_date: "2025-03-15T10:30:00.000Z"
 
 ## Installation
 
+### From Community Plugins
+
+1. Open **Settings → Community Plugins → Browse**
+2. Search for "Publish Status Indicator"
+3. Click **Install**, then **Enable**
+
 ### Manual
 
 1. Clone or download this repository into your vault's `.obsidian/plugins/publish-status-indicator/` folder
