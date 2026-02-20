@@ -74,6 +74,11 @@ npm run dev     # watch mode (dev build)
 npm run build   # production build (with type checking)
 ```
 
+
+## Inspiration
+
+This plugin was built in response to a request by u/katgravityrush_ in [this Reddit thread](https://www.reddit.com/r/ObsidianMD/comments/1r8vw0w/anyone_have_a_plugin_request/) — a status bar indicator for publish state.
+
 ## License
 
 MIT
